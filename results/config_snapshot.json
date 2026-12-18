@@ -1,0 +1,212 @@
+{
+ "fingerprint": "066deb1ce2",
+ "saved": "2026-10-25 07:14:30",
+ "note": "tạo từ cấu hình hiện hành; các giá trị trùng hằng số cũ (đã đối chiếu seed của 14 phương pháp trên NetScience WC k=20 với main_wc.csv)",
+ "values": {
+  "diffusion": {
+   "p_ic": 0.01,
+   "models": [
+    "wc",
+    "ic"
+   ]
+  },
+  "sampling": {
+   "theta_wc_min": 50000,
+   "theta_wc_per_node": 2,
+   "theta_ic": 200000,
+   "min_per_stratum": 200,
+   "eval_wc_mult": 4,
+   "eval_wc_min_per_stratum": 2000,
+   "eval_ic_theta": 2000000,
+   "eval_ic_min_per_stratum": 20000,
+   "live_eval_ic_theta": 400000,
+   "check_seed_offset": 5000,
+   "eval_seed": 999,
+   "chunk": 20000,
+   "threads": 16
+  },
+  "objective": {
+   "eps": 0.01,
+   "eps_choices": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "tau": 0.3,
+   "tau_choices": [
+    0.05,
+    0.1,
+    0.3,
+    0.5
+   ],
+   "alpha": 0.5,
+   "welfare_alphas": [
+    0.5,
+    -2.0
+   ],
+   "reach_threshold": 0.05,
+   "coef": "uniform"
+  },
+  "lambda": {
+   "grid": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+   ],
+   "beta_main": 0.05,
+   "beta_alt": 0.1,
+   "beta_choices": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "lambda_side": 0.5
+  },
+  "algo": {
+   "imm_eps": 0.5,
+   "imm_ell": 1.0,
+   "saturate_iters": 12,
+   "pagerank_alpha": 0.85,
+   "pagerank_iters": 100,
+   "mc_greedy_runs": 200,
+   "mc_threads": 16
+  },
+  "certificate": {
+   "delta": 0.05,
+   "iters1": 300,
+   "iters2": 150
+  },
+  "experiment": {
+   "k_list": [
+    1,
+    5,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "repeats": 10,
+   "robustness_repeats": 3,
+   "sensitivity_repeats_max": 5,
+   "sensitivity_k": 50,
+   "tradeoff_k": [
+    20,
+    50
+   ],
+   "alpha_grid": [
+    0.9,
+    0.5,
+    0.0,
+    -0.5,
+    -1.0,
+    -2.0,
+    -5.0,
+    -10.0
+   ],
+   "tradeoff_lambdas": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+   ],
+   "eps_grid": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+   ],
+   "tau_grid": [
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0
+   ],
+   "reuse_lambdas_n": 11,
+   "reuse_thetas": [
+    100000,
+    300000,
+    1000000
+   ],
+   "reuse_k": 50,
+   "robust_ks": [
+    5,
+    10,
+    20,
+    30,
+    50
+   ],
+   "robust_resolutions": [
+    1.0,
+    2.0,
+    3.0
+   ],
+   "robust_louvain_seeds": [
+    0,
+    1,
+    2
+   ],
+   "toy_mc_runs": 50000,
+   "certificate_repeats": 5
+  },
+  "live": {
+   "max_jobs": 2,
+   "max_k": 50,
+   "max_reps": 5,
+   "max_theta": 2000000,
+   "max_theta_eval": 3000000,
+   "default_k": 20,
+   "default_reps": 3,
+   "beta_max": 0.2,
+   "visual_default_theta": 100000,
+   "visual_max_k": 30,
+   "trace_max_k": 20,
+   "rr_demo_max_k": 12,
+   "rr_demo_sets": 10,
+   "rr_demo_theta": 600,
+   "rr_demo_max_theta": 5000
+  },
+  "viz": {
+   "max_nodes": 1500,
+   "max_edges": 9000,
+   "mc_runs_activation": 1500,
+   "mc_runs_rr": 2000,
+   "threads": 4,
+   "cascade_max_steps": 60
+  },
+  "server": {
+   "port": 8765
+  }
+ }
+}

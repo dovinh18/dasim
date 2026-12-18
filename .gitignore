@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+# numba JIT cache
+*.nbi
+*.nbc
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/node_modules/.tmp/
+
+# Datasets: re-download with `sh data/download.sh`; processed caches are regenerated on first run
+data/raw/
+data/processed/
+
+# Intermediate / superseded results (final CSVs, stats.md and figures in results/ are kept)
+results/parts/
+results/old_*/
+results/logs/
+
+# Logs, editors, OS
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code settings and internal documents (kept local, not pushed)
+.claude/
+docs/
+
+# Secrets and local credentials (none exist now; keep them out if ever added)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+*.secret
